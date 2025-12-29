@@ -1,0 +1,36 @@
+How many players are there in a football team?
+9
+10
+11
+12
+3
+Which sport uses a bat and ball?
+Hockey
+Cricket
+Football
+Tennis
+2
+Who is known as the fastest man in the world?
+Michael Phelps
+Usain Bolt
+Cristiano Ronaldo
+Lionel Messi
+2
+Which country won the FIFA World Cup 2018?
+Brazil
+Germany
+France
+Argentina
+3
+How many rings are there in the Olympic symbol?
+4
+5
+6
+7
+2
+Which sport is played at Wimbledon?
+Cricket
+Football
+Tennis
+Hockey
+3

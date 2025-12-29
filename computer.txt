@@ -1,0 +1,36 @@
+What does CPU stand for?
+Central Processing Unit
+Computer Personal Unit
+Central Program Utility
+Control Processing Unit
+1
+Which language is used for web development?
+Python
+HTML
+C++
+Java
+2
+What does RAM stand for?
+Read Access Memory
+Random Access Memory
+Run Access Memory
+Real Access Memory
+2
+Which device is used to input data?
+Monitor
+Printer
+Keyboard
+Speaker
+3
+What is the brain of the computer?
+Hard Disk
+RAM
+CPU
+Motherboard
+3
+Which company developed Windows?
+Apple
+Google
+Microsoft
+IBM
+3
